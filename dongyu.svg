@@ -4,6 +4,7 @@
 <style>
 svg{color:#172e47;--mist:#608cad;--seal:#c23a35}
 @media(prefers-color-scheme:dark){svg{color:#d2e3f2;--mist:#98bcd6;--seal:#ff8275}}
+@keyframes reveal{from{visibility:hidden}to{visibility:visible}}
 @keyframes write{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes rise{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fly{0%{opacity:0;transform:translate(-110px,20px) rotate(-9deg)}45%{opacity:.9;transform:translate(-35px,-3px) rotate(4deg)}100%{opacity:1;transform:none}}
@@ -11,7 +12,7 @@ svg{color:#172e47;--mist:#608cad;--seal:#c23a35}
 @keyframes spread{from{opacity:0;transform:scale(.03)}to{opacity:1;transform:scale(1)}}
 .bird{transform-box:fill-box;transform-origin:center;animation:fly 1.5s ease-out .32s both}
 .wave{transform-origin:1392px 284px;animation:spread .68s ease-out 1.9s both}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;visibility:visible!important}}
 </style>
 <defs><path id="p0" d="M406.35,201.06 407.98,201.31 409.63,201.62 411.29,201.99 412.97,202.45 414.66,203.04 416.4,203.82 418.17,204.93 419.94,206.65 421.32,209.36 421.51,212.76 420.07,215.37 418.38,217.08 416.69,218.29 415.02,219.21 413.67,219.82 412.34,220.56 410.93,221.34 409.53,222.13 408.13,222.92 406.72,223.71 405.36,224.55 404,225.39 402.64,226.23 401.27,227.07 399.91,227.92 398.55,228.76 397.18,229.6 395.82,230.44 394.46,231.28 393.09,232.12 392.91,231.88 394.04,230.75 395.17,229.62 396.31,228.49 397.44,227.36 398.58,226.23 399.71,225.1 400.84,223.97 401.98,222.84 403.11,221.7 404.25,220.57 405.34,219.39 406.43,218.21 407.53,217.03 408.62,215.85 409.79,214.61 411.07,213.44 411.96,212.47 412.61,211.54 412.92,210.78 412.8,210.5 413.14,210.74 413.39,210.51 413.2,209.72 412.6,208.72 411.72,207.69 410.67,206.67 409.51,205.69 408.28,204.74 406.99,203.82 405.65,202.94Z"/>
 <mask id="m0" maskUnits="userSpaceOnUse" x="370" y="176" width="220" height="136">
@@ -95,25 +96,25 @@ svg{color:#172e47;--mist:#608cad;--seal:#c23a35}
 <path opacity=".74" d="M28 11 Q19 0 5 0 Q18 4 21 13Z"/>
 <path opacity=".53" d="M28 12 Q23 21 8 24 Q15 23 21 13Z"/>
 </g></defs>
-<g fill="currentColor"><g mask="url(#m0)"><use href="#p0"/></g>
-<g mask="url(#m1)"><use href="#p1"/></g>
-<g mask="url(#m2)"><use href="#p2"/></g>
-<g mask="url(#m3)"><use href="#p3"/></g>
-<g mask="url(#m4)"><use href="#p4"/></g>
-<g mask="url(#m5)"><use href="#p5"/></g>
-<g mask="url(#m6)"><use href="#p6"/></g>
-<g mask="url(#m7)"><use href="#p7"/></g>
-<g mask="url(#m8)"><use href="#p8"/></g>
-<g mask="url(#m9)"><use href="#p9"/></g>
-<g mask="url(#m10)"><use href="#p10"/></g>
-<g mask="url(#m11)"><use href="#p11"/></g>
-<g mask="url(#m12)"><use href="#p12"/></g>
-<g mask="url(#m13)"><use href="#p13"/></g>
-<g mask="url(#m14)"><use href="#p14"/></g>
-<g mask="url(#m15)"><use href="#p15"/></g>
-<g mask="url(#m16)"><use href="#p16"/></g>
-<g mask="url(#m17)"><use href="#p17"/></g>
-<g mask="url(#m18)"><use href="#p18"/></g>
+<g fill="currentColor"><g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.0200s both" mask="url(#m0)"><use href="#p0"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.0995s both" mask="url(#m1)"><use href="#p1"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.1627s both" mask="url(#m2)"><use href="#p2"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.2692s both" mask="url(#m3)"><use href="#p3"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.3649s both" mask="url(#m4)"><use href="#p4"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.4389s both" mask="url(#m5)"><use href="#p5"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.5508s both" mask="url(#m6)"><use href="#p6"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.6141s both" mask="url(#m7)"><use href="#p7"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.6827s both" mask="url(#m8)"><use href="#p8"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.8324s both" mask="url(#m9)"><use href="#p9"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 0.9497s both" mask="url(#m10)"><use href="#p10"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 1.0562s both" mask="url(#m11)"><use href="#p11"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 1.1519s both" mask="url(#m12)"><use href="#p12"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 1.2151s both" mask="url(#m13)"><use href="#p13"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 1.3757s both" mask="url(#m14)"><use href="#p14"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 1.4605s both" mask="url(#m15)"><use href="#p15"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 1.5130s both" mask="url(#m16)"><use href="#p16"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 1.5654s both" mask="url(#m17)"><use href="#p17"/></g>
+<g visibility="hidden" style="animation:reveal .001s steps(1,end) 1.6178s both" mask="url(#m18)"><use href="#p18"/></g>
 
 <g stroke="var(--seal)" stroke-width="1.5" fill="none" style="animation:fall .24s ease-out 1.79s both">
 <rect x="586" y="258" width="17" height="18" rx="2"/>
